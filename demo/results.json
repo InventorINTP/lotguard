@@ -1,0 +1,67 @@
+[
+  {
+    "sample": "blurred.png",
+    "verdict": "NO_RECORD",
+    "reason": "No matching record found. This does not mean the product is safe.",
+    "read": {
+      "product_name": "Exampleol 200 mg",
+      "ndc": "00000-0001",
+      "lot": "DEMO4821",
+      "expiry": "06/2027",
+      "lot_evidence": null
+    },
+    "records": [],
+    "seconds": 10.5
+  },
+  {
+    "sample": "clear.png",
+    "verdict": "NO_RECORD",
+    "reason": "No matching record found. This does not mean the product is safe.",
+    "read": {
+      "product_name": "Examplol 200 mg",
+      "ndc": "00000-0001",
+      "lot": "DEMO4821",
+      "expiry": "08/2027",
+      "lot_evidence": "LOT DEMO4821"
+    },
+    "records": [],
+    "seconds": 7.5
+  },
+  {
+    "sample": "recalled.png",
+    "verdict": "MATCH",
+    "reason": "Product and lot both appear in an FDA enforcement report.",
+    "read": {
+      "product_name": "Cefdinir 300 mg Capsules",
+      "ndc": "67296-1216-2",
+      "lot": "N24131X1",
+      "expiry": "11/30/2026",
+      "lot_evidence": "LOT N24131X1"
+    },
+    "records": [
+      {
+        "recall_number": "D-0225-2027",
+        "status": "Ongoing",
+        "classification": "Class II",
+        "product_description": "Cefdinir 300MG, capsules, 20-count bottle (NDC 67296-1216-2), Rx only, Manufactured by: Rising Health LLC, Saddlebrook NJ, 07663; Distributed by: Redpharm Drug, Eden Prairie, MN 55344.",
+        "code_info": "Lot N24131X1 (Exp. 11/30/2026)",
+        "reason_for_recall": "CGMP Deviations"
+      }
+    ],
+    "seconds": 5.6
+  },
+  {
+    "sample": "tilted.png",
+    "verdict": "NO_RECORD",
+    "reason": "No matching record found. This does not mean the product is safe.",
+    "read": {
+      "product_name": "Examplol 200 mg",
+      "ndc": "00000-0001",
+      "lot": "DEMO4821",
+      "expiry": "08/2027",
+      "lot_evidence": "LOT DEMO4821"
+    },
+    "records": [],
+    "seconds": 6.4
+  }
+]

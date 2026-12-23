@@ -1,4 +1,9 @@
-"""Synthetic labels only (fictional products and lots), so no real data is used."""
+"""Synthetic labels only, so no real package photos or personal data are used.
+
+The recalled sample copies the product name and lot text from a public openFDA
+enforcement record (D-0225-2027) so the demo can show a MATCH verdict. It is a
+synthetic image, not a real package.
+"""
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
@@ -24,4 +29,7 @@ if __name__ == "__main__":
     label("Examplol 200 mg", "00000-0001", "DEMO4821", "08/2027", OUT / "clear.png")
     label("Examplol 200 mg", "00000-0001", "DEMO4821", "08/2027", OUT / "tilted.png", angle=7)
     label("Examplol 200 mg", "00000-0001", "DEMO4821", "08/2027", OUT / "blurred.png", blur=7)
+    # openFDA drug enforcement D-0225-2027: Cefdinir 300 mg capsules, Lot N24131X1
+    label("Cefdinir 300 mg Capsules", "67296-1216-2", "N24131X1", "11/30/2026",
+          OUT / "recalled.png")
     print("wrote", OUT)

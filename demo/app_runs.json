@@ -1,0 +1,42 @@
+[
+  {
+    "source": "POST /check via local uvicorn app:app (2026-12-23)",
+    "sample": "recalled.png",
+    "verdict": "MATCH",
+    "reason": "Product and lot both appear in an FDA enforcement report.",
+    "read": {
+      "product_name": "Cefdinir 300 mg Capsules",
+      "lot": "N24131X1",
+      "lot_evidence": "LOT N24131X1"
+    },
+    "recall_number": "D-0225-2027",
+    "seconds": 6.0,
+    "screenshot": "demo/screenshots/recalled.png"
+  },
+  {
+    "source": "POST /check via local uvicorn app:app (2026-12-23)",
+    "sample": "clear.png",
+    "verdict": "NO_RECORD",
+    "reason": "No matching record found. This does not mean the product is safe.",
+    "read": {
+      "product_name": "Examplol 200 mg",
+      "lot": "DEMO4821",
+      "lot_evidence": "LOT DEMO4821"
+    },
+    "seconds": 15.5,
+    "screenshot": "demo/screenshots/clear.png"
+  },
+  {
+    "source": "POST /check via local uvicorn app:app (2026-12-23)",
+    "sample": "blurred.png",
+    "verdict": "UNREADABLE",
+    "reason": "Name or lot unclear, or two reads disagree. Retake the photo.",
+    "read": {
+      "product_name": "Examplol 200 mg",
+      "lot": "DEMO48021",
+      "lot_evidence": "LOT DEMO48021"
+    },
+    "seconds": 20.9,
+    "screenshot": "demo/screenshots/blurred.png"
+  }
+]
