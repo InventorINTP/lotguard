@@ -6,6 +6,9 @@ Built for the [Nebius AI Builder Hackathon](https://nebiusaibuilderhackathon.dev
 with **NVIDIA Nemotron 3.5 Super VL** (`nvidia/Nemotron-3.5-Super-VL`) hosted on
 **Nebius Token Factory**.
 
+- Devpost submission: <https://devpost.com/software/lotguard>
+- Demo video (2:41, English narration): <https://youtu.be/GiOni7n9AhE>
+
 ## Why
 
 FDA drug recall notices name a product and a lot code, for example `Lot N24131X1`.
